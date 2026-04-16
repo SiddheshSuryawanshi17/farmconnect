@@ -2,7 +2,7 @@
 
 FarmConnect is a full-stack web application that connects Farmers & Consumers directly — enabling product browsing, transaction tracking, market access, and language support for regional users.
 
-✳️ GitHub Repository: https://github.com/Sneham-06/farmconnect/
+✳️ A project by Tanishka Jadhava & Siddhesh Suryawanshi
 
 📘 About the Project
 
@@ -78,8 +78,7 @@ Database 	 MongoDB Atlas
 🛠 Installation & Setup
 
 🔹 Clone the repo
-   git clone      
-https://github.com/Sneham-06/farmconnect.git
+   git clone <your-repo-url>
   cd farmconnect
 
 🔹 Setup Backend
@@ -122,14 +121,12 @@ GET	      /dashboar     	User dashboard
 
 📈 Analytics dashboard
 
-👩‍💻 Author
+👩‍💻 Authors
 
-Sneha Mudgal
+**Tanishka Jadhava** & **Siddhesh Suryawanshi**
 
-📍 India
+📍 Third Year Computer Engineering Students
 
-💼 Full Stack Developer (React + Node + MongoDB)
+🏫 Savitribai Phule Pune University (SPPU)
 
-📧 Email: snehamudgal18@gmail.com
-
-🔗 GitHub: https://github.com/Sneham-06
+💼 Full Stack Developers (React + Node + MongoDB)
